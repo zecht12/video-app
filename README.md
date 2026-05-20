@@ -4,7 +4,8 @@
 
 **Description**: An integrated web application designed to securely manage video catalogs and control user access. This system provides a centralized platform with a Role-Based Access Control (RBAC) architecture. Administrators have full authority to manage users, categorize content, upload large media files, and dynamically approve or reject customer requests to watch locked videos. Each approved request is bound by a strict, customizable expiration time limit (Expired At) to ensure digital asset security.
 
-**Source Code**: [GitHub Repository](https://github.com/zecht12/vidapp-mediatama)
+**Source Code**: [GitHub Repository](https://github.com/zecht12/video-app.git)
+
 
 **Technologies**:
 <br />
