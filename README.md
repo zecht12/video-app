@@ -39,8 +39,8 @@ To run this application properly in your local development environment, please f
 
 **1. Clone the Repository & Install Dependencies**
 ```bash
-git clone <your-repository-url>
-cd vidapp-mediatama
+git clone https://github.com/zecht12/video-app.git
+cd vidapp-app
 
 # Install PHP dependencies via Composer
 composer install
